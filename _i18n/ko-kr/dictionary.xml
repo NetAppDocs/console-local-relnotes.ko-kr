@@ -125,6 +125,6 @@
   <block id="335272593837dc282e2df95a4a0177c6" category="list-text">*향상된 선택 테이블*: 선택 테이블에 한 번에 더 많은 행과 열이 표시됩니다. 복원 화면은 간격과 이동 경로 표시를 개선하여 워크플로우에서 현재 위치를 확인할 수 있습니다.</block>
   <block id="f0e5c0e1059e3a13f23bf2b09cc506f2" category="list-text">*단계별 탐색*: *다음* 및 *계속* 버튼 기능이 개선되어 실수로 다음 주요 단계로 건너뛰는 것을 방지합니다. *이전* 버튼을 누르면 마지막으로 완료한 화면으로 돌아가며 이전 선택 사항이 유지되므로 단계를 다시 시작할 필요가 없습니다.</block>
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*소스 볼륨 선택 시 더 자세한 정보 표시*: 이제 볼륨 목록에 볼륨 유형, 볼륨 스타일, SnapLock 유형, 기존 보호 및 보호 상태가 표시됩니다. 기존 보호 열이 더 넓어져 모든 보호 표시기(스냅샷, 복제 및 백업)를 확인할 수 있습니다.</block>
-  <block id="da6b444d508815a1ee28ad87ca1663f9" category="list-text">*Azure 중국 리전에 호스팅된 볼륨 보호 지원*: 이제 ONTAP 볼륨을 Azure 중국(21Vianet)의 Azure Blob 스토리지에 백업할 수 있습니다. 이 지원은 Cloud Volumes ONTAP과 온프레미스 ONTAP 시스템 모두에 적용됩니다. 상용 Azure 및 Azure 정부 리전은 변경되지 않았습니다.</block>
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026년 11월 23일</block>
+  <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Azure 중국 북부 3 지역에 호스팅된 볼륨 보호 지원*: 이제 ONTAP 볼륨을 Azure 중국 북부 3 지역(21Vianet)의 Azure Blob 스토리지에 백업할 수 있습니다. 이 지원은 Cloud Volumes ONTAP 및 온프레미스 ONTAP 시스템 모두에 적용됩니다. 상용 Azure 및 Azure Government 지역은 변경되지 않았습니다.</block>
 </blocks>
