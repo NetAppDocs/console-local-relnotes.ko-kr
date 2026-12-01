@@ -127,4 +127,153 @@
   <block id="e32f3db58cd6a52e42519a253337192b" category="list-text">*소스 볼륨 선택 시 더 자세한 정보 표시*: 이제 볼륨 목록에 볼륨 유형, 볼륨 스타일, SnapLock 유형, 기존 보호 및 보호 상태가 표시됩니다. 기존 보호 열이 더 넓어져 모든 보호 표시기(스냅샷, 복제 및 백업)를 확인할 수 있습니다.</block>
   <block id="915ff3f4971afffdc671ac4bb1e52630" category="section-title">2026년 11월 23일</block>
   <block id="5215ae7f44a396a4e65eaec77c33e34a" category="list-text">*Azure 중국 북부 3 지역에 호스팅된 볼륨 보호 지원*: 이제 ONTAP 볼륨을 Azure 중국 북부 3 지역(21Vianet)의 Azure Blob 스토리지에 백업할 수 있습니다. 이 지원은 Cloud Volumes ONTAP 및 온프레미스 ONTAP 시스템 모두에 적용됩니다. 상용 Azure 및 Azure Government 지역은 변경되지 않았습니다.</block>
+  <block id="f8a608ad9b8151d28cef8c989fc88592" category="doc">관리 기능</block>
+  <block id="1ee8f5ccba3d89ca6c07d13586f1560e" category="paragraph">관리 기능을 사용하면 액세스, 네트워크 연결, 감사, 지원 데이터, 마이그레이션 및 VM을 포함하여 NetApp Console 로컬 배포를 설정, 보호 및 유지 관리할 수 있습니다. 업그레이드하기 전에 인바운드 포트 변경 사항을 검토하십시오. 차단된 포트의 연결이 작동을 멈출 수 있습니다.</block>
+  <block id="8e17c7782364f702e18ff6a32ffe8f5d" category="section-title">콘솔 작업 역할을 사용하여 시스템 설정에 대한 액세스를 제어하십시오.</block>
+  <block id="08fd8f01ebc0717f1b528ccfa7f153fb" category="inline-link">콘솔 운영 역할에 대해 알아보십시오</block>
+  <block id="292c4f611d82559fecafe427e3cd49c4" category="paragraph">이제 NetApp Console 로컬 배포의 콘솔 &gt; 시스템 구성 페이지에서 누가 설정을 구성하고 누가 보기만 할 수 있는지 제어할 수 있습니다. 콘솔 운영 관리자는 설정을 구성하고, 콘솔 운영 보기 사용자는 설정을 변경하지 않고 검토합니다.<block ref="e87e37afcf08a6ca3f2709b9a607dabf" category="inline-link-rx"></block>.</block>
+  <block id="7cb7bf88960c96375e181b80cd8fa6aa" category="section-title">한 페이지에서 멤버를 추가하고 역할을 할당하십시오</block>
+  <block id="e9597070609b48004748c351348e14e4" category="inline-link">멤버 추가 및 역할 할당에 대해 알아보세요</block>
+  <block id="7dd022f20c92177733544846d476b4fb" category="inline-link">멤버 액세스 관리에 대해 알아보십시오</block>
+  <block id="e86fcaff07541597e94d4050c9a25cfa" category="paragraph">이제 NetApp Console 로컬 배포의 한 페이지에서 멤버를 추가하고 역할을 할당할 수 있으므로 새 사용자가 더 빠르게 액세스 권한을 얻을 수 있습니다. 역할 범주 대신 검색 가능한 하나의 역할 목록에서 선택할 수 있습니다.<block ref="835e635b021c8ebbe3264bbf7221c175" category="inline-link-rx"></block> 및<block ref="ef2f1083bdddeee3289b89d92d014aa5" category="inline-link-rx"></block>.</block>
+  <block id="e7be50486d6ed37bbc34b92e023e9203" category="section-title">Active Directory 그룹에 역할 할당</block>
+  <block id="15fe08ef157f7539cb250da59131a49c" category="inline-link">Active Directory 그룹 역할에 대해 알아보십시오</block>
+  <block id="1e752c3555b51359d494aef8fe006c22" category="inline-link">Active Directory 통합에 대해 알아보세요</block>
+  <block id="cbcc8636b0b5e5bdd8daf1db19c3df9a" category="paragraph">이제 NetApp 콘솔 로컬 배포에서 Active Directory 그룹을 페더레이션 그룹으로 추가하고 조직, 폴더 또는 플릿 수준에서 액세스 역할을 할당하여 디렉터리 기반 팀을 더 빠르게 온보딩할 수 있습니다.<block ref="c2105ce58f6cd22a0ed268e5a0b736e5" category="inline-link-rx"></block> 및<block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>.</block>
+  <block id="050861555c45df44ce03a8161a6d1246" category="section-title">여러 도메인 컨트롤러에서 인증을 사용할 수 있도록 유지</block>
+  <block id="daaab713ee7e8d740ee73d656334bcbe" category="paragraph">이제 백업 도메인 컨트롤러를 추가하여 기본 도메인 컨트롤러에 장애가 발생할 경우 NetApp 콘솔 로컬 배포에서 디렉터리 인증을 계속 사용할 수 있습니다. 또한 UPN 또는 Bind DN으로 연결하고, 디렉터리 검색을 특정 OU로 제한하고, Active Directory 통합을 삭제하지 않고 업데이트할 수 있습니다.<block ref="dcd48404039d6e90e583ce42b5a456ac" category="inline-link-rx"></block>.</block>
+  <block id="c5dfedcfba2455266e12ef6f6c53eb9f" category="section-title">Active Directory 장애 발생 시에도 액세스 유지</block>
+  <block id="db91fef321c63ada41144d503ad77aed" category="inline-link">로컬 관리자 사용자에 대해 알아보세요</block>
+  <block id="ec569107fc782efa10da677bb609e371" category="paragraph">이제 Active Directory를 사용할 수 없거나 조직 관리자를 사용할 수 없는 경우 로컬 관리자 사용자가 NetApp Console 로컬 배포에 대한 비상 액세스 권한을 유지할 수 있도록 설정할 수 있습니다. 이를 통해 장애 발생 시 사용자를 관리하고 역할을 업데이트할 수 있습니다.<block ref="7badcaad4f2844e33466dc9ae4b69f5b" category="inline-link-rx"></block>.</block>
+  <block id="b4358b02a9f163c87da1a01264109625" category="section-title">프록시를 통해 아웃바운드 트래픽 라우팅</block>
+  <block id="424593ff13f74e5f93039816ee96c32f" category="inline-link">프록시 서버 구성 알아보기</block>
+  <block id="dbc994f7c820563e7b6436256b4919dd" category="paragraph">이제 명시적 또는 투명 프록시 서버를 구성하여 NetApp Console 로컬 배포에서 나가는 인터넷 트래픽이 조직의 네트워크 정책을 따르도록 할 수 있습니다.<block ref="07558127404bc9ab361b6861ce1b69d4" category="inline-link-rx"></block>.</block>
+  <block id="38126b0178da4e0a43f0df630528ea09" category="section-title">CA 서명 인증서로 연결을 보호하십시오</block>
+  <block id="215fe504e565ace3dcd6beab6077261e" category="inline-link">CA 서명 HTTPS 인증서에 대해 알아보세요</block>
+  <block id="e82177644201091de0eb542860bf67f7" category="paragraph">이제 NetApp Console 로컬 배포에 CA 서명 HTTPS 인증서를 설치하여 연결이 조직의 보안 정책을 준수하도록 할 수 있습니다.<block ref="d4d217f447e015f6195866ff1ff1d5d9" category="inline-link-rx"></block>.</block>
+  <block id="577450cfdbe40adb86f62e7cd1052921" category="section-title">감사 페이지에서 콘솔 어시스턴트 워크플로를 검토하십시오.</block>
+  <block id="224a53836ed826f196afab0e62378030" category="inline-link">콘솔 어시스턴트 워크플로 검토에 대해 알아보십시오</block>
+  <block id="ac9af2b46c2d51dc52a1a60546819847" category="paragraph">이제 다른 감사 대상 작업과 함께 NetApp Console 로컬 배포의 감사 페이지에서 콘솔 어시스턴트 워크플로를 찾을 수 있습니다. 워크플로를 펼쳐 시스템 권장 사항 등 세부 정보를 확인하십시오.<block ref="a9f162a34f10c4778a153ba661d5da44" category="inline-link-rx"></block>.</block>
+  <block id="f2f4f81a65ada20df313ab59aa5eb5a9" category="section-title">상관 관계 ID를 사용하여 ONTAP 변경 사항에 대한 작업 추적</block>
+  <block id="e896cb07f57df2295d83b300439d9537" category="inline-link">콘솔 작업을 ONTAP으로 추적하는 방법에 대해 알아보기</block>
+  <block id="7b6085e9ae014c900f0a7e42815e35d8" category="paragraph">이제 NetApp Console 로컬 배포에서 수행된 작업을 해당 작업이 만든 ONTAP 변경 사항까지 추적할 수 있습니다. 콘솔 로컬 배포는 감사 이벤트, ONTAP 감사 로그 및 변경된 ONTAP 오브젝트의 주석에 하나의 상관관계 ID를 추가하므로, SIEM 툴에서 하나의 타임라인을 구축할 수 있습니다.<block ref="7a79d97d7ded8e44e86d468f3f943869" category="inline-link-rx"></block>.</block>
+  <block id="08b47c7d33544e42103f8b6eb8824201" category="section-title">감사 로그를 웹훅 대상으로 내보내기</block>
+  <block id="010d658ce881c0f74d4b5c13304447a8" category="inline-link">감사 로그 내보내기에 대해 알아보십시오</block>
+  <block id="bc12513c8cb3a7b54b69d49275bc3d81" category="paragraph">이제 NetApp 콘솔 로컬 배포에서 웹훅 대상으로 감사 로그를 내보낼 수 있으므로 외부 애플리케이션에서 기록된 작업에 주의가 필요할 때 팀에 알림을 보내거나 검토 워크플로를 시작할 수 있습니다.<block ref="8ccfaf27e86837f5d2d3f67bf88ba582" category="inline-link-rx"></block>.</block>
+  <block id="e3749f4c91ea71e072329af954b61a7a" category="section-title">AutoSupport가 NetApp 지원팀에 로그 및 알림을 전송하는 시점을 변경합니다.</block>
+  <block id="64bbb89707268ca4ecbd54198eb59e38" category="inline-link">AutoSupport 구성에 대해 알아보기</block>
+  <block id="b504b6e8df0e1737dec8e4e0ec05836b" category="paragraph">이제 AutoSupport 설정을 NetApp 콘솔 로컬 배포에서 검토하고 스토리지 시스템 로그 및 경고를 NetApp 지원팀에 전송하는 시점을 변경할 수 있습니다. AutoSupport는 기본적으로 활성화되어 있습니다.<block ref="7f45c31d350d3b84482ef5012f585df8" category="inline-link-rx"></block>.</block>
+  <block id="294d43e584c65d71669844628f39a0d6" category="section-title">업그레이드하기 전에 차단된 인바운드 포트에서 연결을 이동하십시오.</block>
+  <block id="479f5b79ea8f835a8ca2c383098ad079" category="inline-link">NetApp Console 로컬 배포를 위한 네트워크 포트에 대해 알아보십시오.</block>
+  <block id="b87bab459653cda8b9ac9a2bf1e83cc1" category="paragraph">릴리스 5.1.0은 TCP 포트 22, 443 및 6443을 제외하고 NetApp Console 로컬 배포에 대한 모든 인바운드 트래픽을 차단합니다. 웹 인터페이스용 TCP 포트 9083 등 다른 포트를 사용하는 통합은 설치 또는 업그레이드 후 작동이 중지되므로, 업그레이드하기 전에 포트 443의 HTTPS 등 허용된 포트로 이동하십시오.<block ref="29b122acceece5f0b7a5e7161d2dbafd" category="inline-link-rx"></block>.</block>
+  <block id="e9cfc6fc50b59a87e2895e280a551232" category="section-title">Active IQ Unified Manager에서 마이그레이션</block>
+  <block id="fdc609c4afe680826af3d7c953e302ab" category="inline-link">마이그레이션 계획에 대해 알아보십시오</block>
+  <block id="f33a08416e0671f5fc1ce54207ff8527" category="inline-link">Unified Manager에서 마이그레이션하는 방법에 대해 알아보세요</block>
+  <block id="e895e9c0b7655441a6b2919a780b5bae" category="paragraph">이제 안내에 따라 한 번의 마이그레이션으로 Active IQ Unified Manager 클러스터, 사용자 및 설정을 NetApp 콘솔 로컬 배포로 이동한 다음, 90일간의 기간별 데이터를 가져와 추세를 유지할 수 있습니다.<block ref="b916542514db04f93fe1c7f1e9c377d8" category="inline-link-rx"></block> 및<block ref="5ee4b8b21ccc2fef2515de6b5f076289" category="inline-link-rx"></block>.</block>
+  <block id="40133cf27ca82562c5229674846478f2" category="section-title">배포 크기를 선택하고 나중에 늘리십시오</block>
+  <block id="92212e588a562273bb6807d06fea0bc8" category="inline-link">OVA 파일을 이용한 설치 방법에 대해 알아보세요</block>
+  <block id="f8b60c1349857bb1ab57d59855d09fdd" category="inline-link">VM 크기를 늘리는 방법에 대해 알아보세요</block>
+  <block id="8f53a497d16b02c4353df0cab5bf72cb" category="paragraph">이제 NetApp Console 로컬 배포를 설치할 때 관리할 스토리지 시스템 수에 따라 소형, 중형 또는 대형 배포 크기를 선택할 수 있습니다. 환경이 확장됨에 따라 크기를 늘릴 수 있지만, 더 작은 크기로 되돌릴 수는 없습니다.<block ref="b1192597e3d07b7db5017eaca09b92a8" category="inline-link-rx"></block> 및<block ref="dff33b25d0f55b9cb4bf16cacb5ce39c" category="inline-link-rx"></block>.</block>
+  <block id="058a54755e3d4b02e2a62b9a7c73b53f" category="section-title">포드 및 서비스 네트워크 CIDR 변경</block>
+  <block id="c0941033059e665b16379efffee88598" category="inline-link">포드 및 서비스 네트워크 CIDR을 변경하는 방법을 알아보세요</block>
+  <block id="555c93a7198d801b1763f2a4bc6cacdb" category="paragraph">이제 기본 범위가 네트워크와 충돌하는 경우 유지 관리 콘솔에서 NetApp Console 로컬 배포의 내부 포드 및 서비스 네트워크 범위를 변경할 수 있습니다. 이 변경으로 인해 VM이 재시작되므로 다운타임을 계획하십시오.<block ref="b71c709f52c9809d294c17b2926895e7" category="inline-link-rx"></block>.</block>
+  <block id="566ccd27e9d21ed0e7f05024df798f41" category="section-title">VM 리소스, 인증서 만료 및 구성 변경 실패에 대한 알림을 받으십시오</block>
+  <block id="9cee24f57123c411bc9f7bf324a0d4be" category="inline-link">콘솔 로컬 배포 VM 알림에 대해 알아보세요</block>
+  <block id="5c8800ee3f70d88c73ec1a781731ee83" category="paragraph">이제 서비스 속도가 느려지거나 실패하기 전에 리소스를 추가할 수 있도록 NetApp Console 로컬 배포 VM의 CPU, 메모리 또는 디스크 공간이 부족해지는 시기를 확인할 수 있습니다. 또한 알림 페이지에는 TLS 인증서 만료가 임박한 경우나 프록시 또는 배포 크기 변경 등 구성 변경이 실패한 경우도 표시됩니다.<block ref="2d4092515a652b7297008165fc99ec1b" category="inline-link-rx"></block>.</block>
+  <block id="19ef0a17169127e5e199d0bb3b699667" category="section-title">스토리지 관리 기능</block>
+  <block id="f61b88feeda5d40c147a5f5b768d1110" category="paragraph">스토리지 관리 기능을 사용하면 콘솔 로컬 배포에서 관리하는 스토리지 시스템을 추가, 프로비저닝, 모니터링 및 보호하고 경고 및 이벤트에 대응할 수 있습니다.</block>
+  <block id="3d29b5d6df7c686420c77974bdab4d3a" category="section-title">스토리지 역할을 사용하여 알림 관리</block>
+  <block id="260f6136c7d4aaafed58f767d5b36b80" category="inline-link">스토리지 역할 권한에 대해 알아보세요</block>
+  <block id="23fb9bb9ee29c7e3c7f8805b1bfaf130" category="inline-link">알림 규칙에 대해 알아보십시오</block>
+  <block id="e957d330ed49c64888ee25b0146762b3" category="paragraph">이제 스토리지 관리자는 NetApp Console 로컬 배포에서 알림 규칙을 보고, 생성하고, 수정하고, 삭제할 수 있습니다. 스토리지 뷰어는 규칙을 변경하지 않고도 알림을 볼 수 있습니다.<block ref="eebda3633b28ebaa294ea241954fa76d" category="inline-link-rx"></block> 및<block ref="8e28aafb71e169d9cec6a622dfa3078e" category="inline-link-rx"></block>.</block>
+  <block id="c31ee14fd481b4edb8b96c38d89ace4d" category="section-title">알림과 함께 이벤트 보기</block>
+  <block id="d4567951b020b00b85b1dd539b8fea66" category="inline-link">이벤트 보기에 대해 알아보기</block>
+  <block id="81f5a9e00e54dc57b6145f4da8acd349" category="inline-link">알림 및 이벤트에 대해 알아보십시오</block>
+  <block id="bb7825245247ab794a6d5dfeda08488c" category="paragraph">이제 상태 기반 알림과 별도로 알림 개요 페이지의 이벤트 탭에서 자동 볼륨 크기 조정이나 자율 엔진 작업 등 이벤트의 실시간 피드를 볼 수 있습니다.<block ref="903f8ba8c8b1f14265dc9bfa8968b275" category="inline-link-rx"></block> 및<block ref="fe7468c5077598b8ffda28852c4100f1" category="inline-link-rx"></block>.</block>
+  <block id="a55de3d646751c880d64f40a29007c82" category="section-title">경고, 이벤트 또는 둘 다에 대한 알림을 라우팅합니다.</block>
+  <block id="58665fb716c8a87e96ff413837c10c1d" category="inline-link">알림 규칙 설정 방법에 대해 알아보세요</block>
+  <block id="15bb8546b310889a8bb69ec973363657" category="paragraph">이제 플릿, 시스템 또는 스토리지 클래스별로 조건을 지정하여 경고, 이벤트 또는 둘 다에 일치하는 알림 규칙을 생성할 수 있습니다. 이를 통해 작업 완료 등 운영 이벤트를 기존에 경고에 사용하던 동일한 알림 채널을 통해 라우팅할 수 있습니다.<block ref="c292fe9886ef10a841cf07798332d3ff" category="inline-link-rx"></block></block>
+  <block id="4213ca987b822956b4463ebe7e87f004" category="section-title">알림 모니터를 검토하고 맞춤 설정하세요</block>
+  <block id="22a4f5b41823e3ef1367d7dc5dcd98cf" category="inline-link">경보 및 이벤트 모니터에 대해 알아보세요</block>
+  <block id="cb444d0d8e058359bbb37138c33c0279" category="paragraph">이제 NetApp Console 로컬 배포의 모니터 페이지에서 NetApp이 제공하는 모든 경고 모니터 및 이벤트 모니터를 검토할 수 있습니다. 경고 모니터를 활성화 또는 비활성화하고 임계값을 조정할 수 있습니다.<block ref="afdb93193436f24f2754b8e92dd9c132" category="inline-link-rx"></block>.</block>
+  <block id="e0d5ccb61335e2b89568cf77bf531704" category="section-title">플릿 인벤토리 전체의 보호 및 상태를 모니터링하십시오</block>
+  <block id="2a9328b03dc073e898753f8d7555ec70" category="inline-link">인벤토리를 사용한 플릿 모니터링에 대해 알아보십시오.</block>
+  <block id="ef6a49aeb2fbc2184a031dbc8e687665" category="paragraph">이제 플릿 전체의 보호 범위 및 관계 상태를 검토하고 시스템, SVM, 볼륨 등에서 하드웨어 및 운영 상태를 모니터링할 수 있습니다. 새로운 보호 및 상태 보기는 NetApp Console 로컬 배포 플릿 인벤토리의 용량, 성능 및 보안 보기와 함께 제공됩니다.<block ref="9f37add5377464af27b1d269e4808f0d" category="inline-link-rx"></block>.</block>
+  <block id="2e17bc958f6a5c2b92c6fe29ea652b06" category="section-title">레이블을 사용하여 스토리지에 태그를 지정하고 정리하십시오.</block>
+  <block id="a0aa3b4f9d191af4ac6fe34a03dbfafb" category="inline-link">라벨에 대해 알아보세요</block>
+  <block id="8286b0be90972af55eb7d1285cdfb574" category="paragraph">이제 레이블 카탈로그와 조직 전체 레이블링 규칙을 생성하고, 검색 또는 프로비저닝 중에 시스템, SVM, 볼륨 및 LUN에 수동으로 레이블을 적용할 수 있습니다. 카탈로그를 관리하려면 Label admin 역할을 할당하고 레이블을 적용하려면 Label user 역할을 할당하십시오.<block ref="101b2994f8d06499d3a59ecdb1842e7f" category="inline-link-rx"></block>.</block>
+  <block id="d1c385cc27324f9b04c81c1ab80a7635" category="section-title">스토리지를 프로비저닝할 때 시스템 권장 사항을 받아보세요</block>
+  <block id="ffbd49404635d506378cb78828981db4" category="inline-link">스토리지 프로비저닝에 대해 알아보세요</block>
+  <block id="7f23b39c7d2a0a1c871d8645079848cd" category="paragraph">스토리지 클래스를 사용하여 볼륨 또는 LUN을 프로비저닝할 때 이제 스토리지 클래스 정책과의 적합성을 기준으로 순위가 매겨진 상위 권장 시스템 중에서 선택할 수 있습니다. 볼륨 및 LUN 생성은 이제 백그라운드 작업으로 실행되며, 시작, 완료 또는 실패 시 알림을 받게 됩니다.<block ref="b7982b4f08da6438ba647cca592f7c2a" category="inline-link-rx"></block>.</block>
+  <block id="91c74974153510715ee25cc1f92d2603" category="section-title">기존 볼륨에 스토리지 클래스 연결</block>
+  <block id="0d0642f2a49ea1c6a80410fb242c7cc0" category="inline-link">볼륨에 스토리지 클래스를 연결하는 방법에 대해 알아보십시오</block>
+  <block id="cf50d53dfc13356d113f6ad474a0a9e4" category="paragraph">이제 NetApp Console 로컬 배포에서 기존 볼륨의 스토리지 클래스를 연결, 변경 또는 제거하여 해당 클래스에 따라 볼륨을 모니터링할 수 있습니다.<block ref="1d76f6ab253b70bff54152821f109786" category="inline-link-rx"></block>.</block>
+  <block id="55feb2c1b6ebf5802fc04b44adb8b3f7" category="section-title">스토리지 클래스 드리프트에 대한 자동 수정 기능을 켜십시오.</block>
+  <block id="736bf42d54d6d706febecdc648930b74" category="inline-link">스토리지 클래스 드리프트 해결에 대해 알아보십시오.</block>
+  <block id="6f3442c8bd53316caddb3e5a2ef3cefd" category="paragraph">이제 시스템에서 정의한 스토리지 클래스에 대해 자동 수정 기능을 활성화할 수 있습니다. 이렇게 하면 일치하는 드리프트 경고가 발생할 때 NetApp Console 로컬 배포에서 예상되는 자동 증가 또는 스냅샷 정책 설정을 복원합니다.<block ref="e03e1b5269de379452f2ce50e528ce2d" category="inline-link-rx"></block>.</block>
+  <block id="51d3858d115054709ed659e70da0de60" category="section-title">StorageGRID 및 E-Series 시스템을 추가하십시오</block>
+  <block id="adf18a387ba8f848ab8d5704f38a18f5" category="inline-link">시스템 추가에 대해 알아보세요</block>
+  <block id="4801f431b452f7416e5a2ca91e0fdbb8" category="paragraph">이제 온프레미스 ONTAP 클러스터 외에도 동일한 안내식 시스템 추가 흐름을 사용하여 StorageGRID 및 E-Series 시스템을 NetApp Console 로컬 배포에 추가할 수 있습니다.<block ref="e6d8617cd343473a5c9f3ad433f8a93d" category="inline-link-rx"></block>.</block>
+  <block id="8c7129536a7a20d2eef949799bf58ad6" category="section-title">그룹 및 일괄 수정 알림</block>
+  <block id="4cb2fd0e49e193363c34815a9efa86fe" category="inline-link">경고 해결 조치에 대해 알아보십시오</block>
+  <block id="3e122e18da94f5733da18a7b0fecae00" category="paragraph">이제 '수정 가능한 알림' 탭에서 알림 규칙별로 그룹화된 알림을 검토하고, 각 알림을 개별적으로 처리하는 대신 전체 그룹에 대해 단일 수정 조치를 적용하거나 알림을 해제할 수 있습니다.<block ref="9aec00b5ed76884a83905313aa93bfa4" category="inline-link-rx"></block>.</block>
+  <block id="55ade3d27d91fd25357b9f15337e59f3" category="section-title">홈 페이지에서 수정 가능한 경고 그룹을 찾으십시오.</block>
+  <block id="5519ade14fb63485514347c092defb23" category="inline-link">홈페이지 지표에 대해 알아보십시오</block>
+  <block id="abc7a43a6c8a481da82704a564c88af6" category="paragraph">이제 NetApp Console 로컬 배포의 홈 페이지에서 직접 해결할 수 있는 경고 그룹을 검토할 수 있습니다. 이 목록은 권장 해결 방법 카드를 대체합니다.<block ref="9b3f2d86c2480a1944b14aed4d014fc9" category="inline-link-rx"></block>.</block>
+  <block id="d0fdead67c69c49018071a1c7b045824" category="section-title">ONTAP 업그레이드를 계획하고 모니터링합니다</block>
+  <block id="d5e67ad9e9a84a282caee216233369b4" category="inline-link">ONTAP 업그레이드에 대해 알아보기</block>
+  <block id="d80a9faa1edf559bb1b35fe4ab380f45" category="inline-link">모니터링 업그레이드에 대해 알아보세요</block>
+  <block id="8cf17fdbe26306c194bceceec3b4c792" category="paragraph">이제 업그레이드 대시보드에서 플릿 전체의 업그레이드 준비 상태, CVE 노출 및 ONTAP 버전 분포를 확인하고, 자동화된 사전 점검 및 사후 점검을 통해 단일 시스템 업그레이드를 계획할 수 있습니다. 진행 중인 업그레이드를 추적하고 전체 플릿의 업그레이드 기록을 검토하십시오. ONTAP 업그레이드는 NetApp Console 로컬 배포에서 기술 미리 보기로 제공됩니다.<block ref="186a78527b5ea0803f5e5c4bf8a2b907" category="inline-link-rx"></block> 및<block ref="fc5a0ca62465b9bc7edfa1cd129293e1" category="inline-link-rx"></block>.</block>
+  <block id="9fe37e8d0c7d3658ae6e1361a91ef2a3" category="section-title">MetroCluster 플릿 관계를 모니터링합니다</block>
+  <block id="df30499d29b03188ec06821a828b9a00" category="inline-link">MetroCluster 플릿 지원에 대해 알아보십시오</block>
+  <block id="5463caf252f8a1e28e267008e8ec5f2f" category="paragraph">이제 다른 보호 관계와 동일한 플릿 보기에서 ONTAP MetroCluster 보호 관계 및 해당 상태를 추적할 수 있습니다.<block ref="91525d35bf40f2c8b01170b1f3a3c0e5" category="inline-link-rx"></block>.</block>
+  <block id="8afe192589869dcf7f31ef3c919340eb" category="section-title">E-Series 및 StorageGRID 알림을 모니터링하십시오</block>
+  <block id="713ceae517dbd9b4bc19b7748f6aea31" category="inline-link">E-Series 알림에 대해 알아보십시오</block>
+  <block id="47bfe166a13ec27b03af9b25e8148268" category="inline-link">StorageGRID 알림에 대해 알아보십시오</block>
+  <block id="a7d039639ec0232a971b726d9b913536" category="paragraph">이제 NetApp Console 로컬 배포에서 ONTAP 및 NetApp Backup and Recovery 경고와 동일한 경고 페이지에서 E-Series 및 StorageGRID 경고를 모니터링할 수 있습니다. 각 경고에는 심각도와 영향 영역이 포함되어 있으며, 이러한 경고를 알림 규칙에 포함할 수 있습니다.<block ref="c407bf1302991c48adf0b88c7c89eec9" category="inline-link-rx"></block> 및<block ref="5ac284fca59283bf8cc67ea2724d1484" category="inline-link-rx"></block>.</block>
+  <block id="d115985d0e9cb53bdab7599089d965be" category="section-title">메트릭, 프로비저닝 및 ONTAP 관리에 콘솔 도우미를 사용하십시오.</block>
+  <block id="d5fc4106714e4828d2904733226a81fc" category="inline-link">지원되는 Console 어시스턴트 작업에 대해 알아보세요.</block>
+  <block id="51c810a679a91a686c0add4faf680c15" category="paragraph">이제 NetApp Console 로컬 배포에서 콘솔 도우미를 사용하여 용량 및 성능 지표를 분석하고, 프로비저닝 권장 사항을 확인하거나 볼륨, LUN 및 CIFS/SMB 공유를 프로비저닝하고, 지원되는 ONTAP 관리 작업을 수행할 수 있습니다. 사용 가능한 작업은 사용자의 역할에 따라 다릅니다. 콘솔 어시스턴트는 기술 미리 보기 기능입니다.<block ref="1cafa0067633f377283b377f244666c4" category="inline-link-rx"></block>.</block>
+  <block id="9486564bf3e93ad4ccf784cbb6ba5ac3" category="section-title">콘솔 어시스턴트가 사용자에게 묻지 않고 수행할 작업을 제어합니다</block>
+  <block id="b3f4bdf77350568247ee23a004478eb0" category="inline-link">콘솔 도우미가 작업을 수행하기 전에 언제 질문할지 선택하는 방법을 알아보십시오.</block>
+  <block id="5d584f7349c0014ee0eb572e004047e7" category="paragraph">이제 NetApp Console 로컬 배포에서 콘솔 어시스턴트가 사용할 기능과 각 기능에 부여할 자율성 수준을 선택할 수 있으므로 스토리지 변경 사항에 대해 팀에서 필요한 검토를 받을 수 있습니다. 스토리지 분석 및 스토리지 관리의 경우 끄기, 새 요청 시 승인 요청 또는 승인 없이 어시스턴트가 진행하도록 허용을 선택하십시오. 콘솔 어시스턴트는 기술 미리 보기 기능입니다.<block ref="84ef4be88a97ee9a5f7009adf0dea206" category="inline-link-rx"></block>.</block>
+  <block id="3e484a8f03db4434901cd900281b8924" category="section-title">데이터 서비스 기능</block>
+  <block id="82e9ca8f5d05430203ccf0997b9c5a09" category="paragraph">데이터 서비스 기능은 NetApp 데이터 보호 및 복구 서비스를 콘솔 로컬 배포 환경에 통합하고, 각 서비스 사용 권한을 제어하는 역할을 제공합니다.</block>
+  <block id="2163bfd097751fd168a95019c9bbbb4e" category="paragraph">콘솔 로컬 배포 5.1.0에는 다음 데이터 서비스 버전이 포함됩니다.</block>
+  <block id="df644ae155e79abf54175bd15d75f363" category="cell">제품명</block>
+  <block id="34b6cd75171affba6957e308dcbd92be" category="cell">버전</block>
+  <block id="26f9b73dcb7d75b93bb9e3723ce4baad" category="cell">이전 릴리스 이후 변경 사항</block>
+  <block id="cc6088539286339733631d73fb51774b" category="cell">NetApp Backup and Recovery</block>
+  <block id="3166695f5111bb49984dab9ce0b4fc77" category="cell">5.9.0</block>
+  <block id="a0f66fdbde042599d314470228f3ca6d" category="inline-link">NetApp Console 페이지의 새로운 기능</block>
+  <block id="8e7ca4dfa3832c945740947f90fd04b7" category="cell"><block ref="242543b3adc9f1f783214aa9997396f2" category="inline-link-rx"></block>(으)로 이동하십시오.</block>
+  <block id="19cbafc0246850c97323cac4fb786794" category="cell">NetApp Disaster Recovery</block>
+  <block id="d19eb187a7cd3e312e97d0d357da0464" category="cell">4.3.9</block>
+  <block id="f80eda857c05138074b68a18c2bd017b" category="inline-link">NetApp Disaster Recovery 페이지의 새로운 기능</block>
+  <block id="7e65437cab8675b3bf8697b8e2e005eb" category="cell">콘솔 로컬 배포의 첫 번째 릴리스입니다. <block ref="71842d495847f4f1083f28799c46225e" category="inline-link-rx"></block>(으)로 이동하십시오.</block>
+  <block id="482624343846ddb29f750bcc754132ea" category="section-title">NetApp Disaster Recovery를 통해 VMware 및 Kubernetes 애플리케이션을 보호하고 복구하십시오.</block>
+  <block id="262fd34ac17fc3795ec399a2830aee77" category="inline-link">재해 복구 역할에 대해 알아보십시오.</block>
+  <block id="67a4b4d0a88d7fc6b0ef85b232ef7613" category="inline-link">데이터 서비스에 대해 알아보기</block>
+  <block id="8469c195211b885c3a4a06c9164b8118" category="paragraph">이제 NetApp Console 로컬 배포에서 NetApp Disaster Recovery를 사용하여 VMware 및 Kubernetes 애플리케이션을 보호하고 장애, 오류 또는 계획된 유지보수 후 복구할 수 있습니다. Disaster Recovery 역할은 서비스를 사용할 수 있는 사용자를 제어합니다.<block ref="81d23a0768e7e65fd0fb82b01c1ba0de" category="inline-link-rx"></block> 및<block ref="588f6912530b04a4d4918457f4fa07c1" category="inline-link-rx"></block>.</block>
+  <block id="0dcaadda8d68cc74b07c19a6eb8bbf9e" category="section-title">NetApp Backup and Recovery에 대한 AWS 및 Azure 자격 증명 관리</block>
+  <block id="62cb0af52eacb7fdaac21cdbfd8d84f1" category="inline-link">AWS 자격 증명에 대해 알아보세요</block>
+  <block id="1e2942e4091cbdd6e3ccf5482661bf65" category="inline-link">Azure 자격 증명에 대해 알아보세요</block>
+  <block id="826c9df3d58bb0334902d5562fd13d82" category="paragraph">이제 NetApp Backup and Recovery를 NetApp Console 로컬 배포에 저장된 AWS 또는 Azure 자격 증명을 사용하여 클라우드 백업 대상에 연결하고, 서로 다른 계정 또는 액세스 범위에 대해 별도의 자격 증명 세트를 관리할 수 있습니다.<block ref="d3a422dd72ea6785ca607d1fdbda22d4" category="inline-link-rx"></block> 또는<block ref="938a370b622d6d206c1d0051efc539b9" category="inline-link-rx"></block>.</block>
+  <block id="67ca9a0fbdb1bf4175c95f742faa5f47" category="doc">NetApp Console 로컬 배포 GA 릴리스 지원</block>
+  <block id="098339c27d0be5b3f8fd9993cd80e708" category="paragraph">이번 릴리스에서 NetApp Backup and Recovery는 모든 워크로드에 대해 NetApp Console 로컬 배포 GA 릴리스를 지원합니다. NetApp Console 로컬 배포는 자체 인프라에 설치할 수 있는 NetApp Console의 독립 실행형 배포입니다. 이번 GA 릴리스에는 다음과 같은 새로운 기능이 포함되어 있습니다.</block>
+  <block id="b91f291cb8c976137f88609b9cc73450" category="list-text">*백업 대상으로서의 Amazon S3*: 이제 FlexGroup 볼륨을 포함한 온프레미스 ONTAP 볼륨을 Amazon S3에 백업하고 해당 백업에서 복원할 수 있습니다. 새 버킷을 생성하거나 기존 버킷을 사용할 수 있으며, DataLock을 사용하여 백업을 삭제 및 수정으로부터 보호할 수 있습니다.</block>
+  <block id="144e2fcf20ec794a4782201b99ebe190" category="list-text">*Azure Blob 스토리지를 백업 대상으로 사용*: 이제 FlexGroup 볼륨을 포함한 온프레미스 ONTAP 볼륨을 Azure Blob 스토리지에 백업하고 해당 백업에서 복원할 수 있습니다. 새 스토리지 계정을 만들거나 기존 계정을 사용할 수 있습니다.</block>
+  <block id="434903ff47fd7731f2f6f83c72de31b6" category="list-text">*S3 호환 오브젝트 스토리지를 백업 대상으로 사용*: 이제 StorageGRID 및 ONTAP S3 외에도 Wasabi 또는 MinIO 등 타사 S3 호환 오브젝트 스토리지에 온프레미스 ONTAP 볼륨을 백업할 수 있습니다. DataLock, 아카이빙 및 MetroCluster 구성은 S3 호환 오브젝트 스토리지에서 지원되지 않습니다.</block>
+  <block id="793163208af6ed49102342cc707d204d" category="list-text">*AWS 또는 Azure로 StorageGRID 아카이빙*: 이제 이전 StorageGRID 백업을 Amazon S3(S3 Glacier 또는 S3 Glacier Deep Archive) 또는 Azure Blob 스토리지로 계층화하여 저비용으로 장기간 보존할 수 있습니다.</block>
+  <block id="a2d6553cbd29fbce765f60dd1752c33f" category="list-text">*AWS PrivateLink 지원*: 이제 공용 S3 엔드포인트 대신 VPC 내의 프라이빗 S3 인터페이스 엔드포인트를 통해 Amazon S3로 백업 트래픽을 전송할 수 있습니다.</block>
+  <block id="35b5807bec4382aaf4dbf481f0f91b54" category="list-text">*Azure Private Link 지원*: NetApp Backup and Recovery는 이제 사용자가 선택한 서브넷의 스토리지 계정에 대한 Azure 프라이빗 엔드포인트를 생성하여 백업 트래픽이 프라이빗 네트워크 내에 유지되도록 할 수 있습니다.</block>
+  <block id="1226814803f16fd6fa267c1b385b3e70" category="list-text">*프록시 지원*: NetApp Backup and Recovery는 이제 NetApp Console 로컬 배포에서 구성한 프록시를 통해 클라우드 트래픽을 전송할 수 있습니다. 로그인 여부와 관계없이 명시적 프록시와 CA 인증서를 사용하여 TLS 트래픽을 검사하는 명시적 프록시가 지원됩니다. 투명 프록시는 지원되지 않습니다.</block>
+  <block id="1f6abd17810c5eb72945cc33eeb38a8b" category="list-text">*ONTAP NFS 볼륨의 인덱스 카탈로그*: 이제 NetApp Console 로컬 배포 클러스터의 로컬 스토리지 대신 사용자가 선택한 ONTAP NFS 볼륨에 ONTAP Volumes Search &amp; Restore에서 사용하는 인덱스 카탈로그를 저장할 수 있습니다.</block>
+  <block id="1fb13f11d46975ea7eb501507d354153" category="paragraph">NetApp Console 로컬 배포에서는 Google Cloud Storage를 백업 대상으로 지원하지 않습니다.</block>
+  <block id="559d912b44ff1cafa5bcdee1d3a05238" category="inline-link">NetApp Console 로컬 배포 설명서</block>
+  <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">NetApp Console 로컬 배포에 대한 자세한 내용은 <block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Kubernetes 워크로드 향상</block>
+  <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">이번 릴리스에서 NetApp Backup and Recovery는 Kubernetes 워크로드에 다음과 같은 향상된 기능을 제공합니다:</block>
+  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*에어갭 리소스에 대한 GA 지원*: NetApp Console 로컬 배포에서 NetApp Backup and Recovery를 실행하는 경우 에어갭 Kubernetes 리소스를 탐색, 보호 및 복원할 수 있습니다. 이 기능은 더 이상 미리 보기 단계가 아니며 이번 릴리스에서 정식으로 제공됩니다.</block>
+  <block id="ec6d9e81bff17ab38a80d5f456223f4a" category="section-title">2026년 12월 1일</block>
 </blocks>
